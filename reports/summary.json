@@ -1,0 +1,9 @@
+{
+  "members": 12000,
+  "claims": 104461,
+  "total_paid": 9544603.19,
+  "claims_flagged": 2858,
+  "amount_at_risk_by_rule_sum": 224511.99,
+  "index_stays": 2853,
+  "readmission_rate_30d": 0.1283
+}

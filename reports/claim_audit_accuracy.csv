@@ -1,0 +1,5 @@
+rule,flagged,planted,precision,recall,amount_at_risk
+duplicate,919,1030,1.0000,0.8922,86172.2900
+place_of_service,618,618,1.0000,1.0000,56570.4000
+not_covered,515,515,1.0000,1.0000,45843.5100
+overpayment,806,824,1.0000,0.9782,35925.7900
